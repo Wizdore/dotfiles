@@ -1,0 +1,12 @@
+id = "wizdore/mouse-battery"
+name = "Mouse Battery"
+version = "1.0.0"
+plugin_api = 43
+author = "wizdore"
+icon = "mouse"
+description = "Logitech mouse battery level, read with Solaar and shown when low."
+dependencies = ["solaar"]
+
+[[widget]]
+id = "battery"
+entry = "widget.luau"

@@ -1,0 +1,11 @@
+id = "wizdore/system-alert"
+name = "System Alert"
+version = "1.0.0"
+plugin_api = 43
+author = "wizdore"
+icon = "alert-triangle"
+description = "CPU, temperature and memory, shown only at worrying levels."
+
+[[widget]]
+id = "alert"
+entry = "widget.luau"

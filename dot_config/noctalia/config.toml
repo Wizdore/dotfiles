@@ -1,0 +1,166 @@
+# Noctalia v5 (migrated from v4). Changes made in the Settings window are saved to
+# ~/.local/state/noctalia/settings.toml and win over this file.
+
+[theme]
+mode = "dark"
+source = "builtin"
+builtin = "Tokyo-Night"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "kcolorscheme", "kitty", "qt" ]
+
+# --- Bar and dock ---
+
+[bar.default]
+position = "top"
+thickness = 30
+margin_ends = 0
+radius_top_left = 0
+radius_top_right = 0
+background_opacity = 0.93
+radius_bottom_left = 0
+radius_bottom_right = 0
+shadow = false
+capsule = false
+scale = 1.25
+widget_spacing = 12
+start = [ "workspace_apps", "media" ]
+center = []
+end = [ "system_alert", "mouse_battery", "claude", "tray", "notifications", "divider", "battery", "divider", "volume", "brightness", "divider", "control-center", "divider", "clock" ]
+
+[widget.clock]
+format = "{:%a %b %d  %H:%M}"
+
+# Workspace numbers with the icons of their open windows
+[widget.workspace_apps]
+type = "taskbar"
+group_by_workspace = true
+workspace_label_placement = "inside"
+show_active_indicator = false
+scale = 1.9
+workspace_group_capsule = false
+font_weight = 700
+
+[widget.divider]
+type = "wizdore/divider:line"
+
+[widget.system_alert]
+type = "wizdore/system-alert:alert"
+
+[widget.claude]
+type = "wizdore/claude-usage:usage"
+
+[widget.mouse_battery]
+type = "wizdore/mouse-battery:battery"
+
+[widget.media]
+max_length = 145.0
+title_scroll = "on_hover"
+hide_when_no_media = true
+
+[dock]
+enabled = true
+auto_hide = true
+reserve_space = false
+active_monitor_only = true
+
+# --- Shell ---
+
+[shell]
+clipboard_enabled = false
+polkit_agent = true
+setup_wizard_enabled = false
+
+    [shell.screenshot]
+    copy_to_clipboard = true
+    save_to_file = false
+
+    [shell.panel]
+    transparency_mode = "soft"
+    session_placement = "floating"
+    session_position = "center"
+
+    [[shell.session.actions]]
+    action = "lock"
+    shortcut = "1"
+
+    [[shell.session.actions]]
+    action = "lock_and_suspend"
+    shortcut = "2"
+
+    [[shell.session.actions]]
+    action = "reboot"
+    shortcut = "4"
+    countdown_seconds = 10.0
+
+    [[shell.session.actions]]
+    action = "logout"
+    shortcut = "5"
+    countdown_seconds = 10.0
+
+    [[shell.session.actions]]
+    action = "shutdown"
+    shortcut = "6"
+    countdown_seconds = 10.0
+    variant = "destructive"
+
+    [[shell.session.actions]]
+    action = "reboot_uefi"
+    shortcut = "7"
+    countdown_seconds = 10.0
+
+[keybinds]
+left = [ "Left", "Ctrl+h" ]
+down = [ "Down", "Ctrl+j" ]
+up = [ "Up", "Ctrl+k" ]
+right = [ "Right", "Ctrl+l" ]
+
+[audio]
+enable_sounds = false
+
+[osd]
+position = "top_right"
+hide_delay_ms = 2000
+
+    # A closing popup makes Hyprland take keyboard focus from an open panel,
+    # so skip popups for toggles that the panels already show.
+    [osd.kinds]
+    bluetooth = false
+    caffeine = false
+    dnd = false
+    nightlight = false
+    power_profile = false
+    wifi = false
+
+[weather]
+enabled = false
+
+# --- Power, lock and night light ---
+
+[idle]
+behavior_order = [ "screen-off", "lock" ]
+pre_action_fade_seconds = 5.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    timeout = 600.0
+    enabled = true
+
+    [idle.behavior.lock]
+    action = "lock"
+    timeout = 660.0
+    enabled = true
+
+[lockscreen]
+lock_before_suspend = true
+
+[location]
+custom_schedule = true
+sunrise = "06:30"
+sunset = "18:30"
+
+[wallpaper]
+directory = "/home/wizdore/Pictures/Wallpapers"
+
+[plugins]
+enabled = [ "wizdore/quick-keys", "wizdore/claude-usage", "wizdore/mouse-battery", "wizdore/system-alert", "wizdore/divider" ]

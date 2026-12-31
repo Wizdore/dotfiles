@@ -1,0 +1,11 @@
+id = "wizdore/divider"
+name = "Divider"
+version = "1.0.0"
+plugin_api = 43
+author = "wizdore"
+icon = "separator-vertical"
+description = "Thin line between bar widgets."
+
+[[widget]]
+id = "line"
+entry = "widget.luau"

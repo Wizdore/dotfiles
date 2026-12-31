@@ -1,0 +1,22 @@
+id = "wizdore/quick-keys"
+name = "Quick Keys"
+version = "1.0.0"
+plugin_api = 53
+author = "wizdore"
+icon = "keyboard"
+description = "One-letter shortcuts for common shell actions."
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 600
+height = "content"
+max_height = 480
+placement = "floating"
+position = "center"
+keyboard_focus = "exclusive"
+capture_keys = [
+    "w", "b", "a", "c", "e", "m", "d", "n", "k", "p", "s",
+    "Up", "Down", "Left", "Right", "ctrl+k", "ctrl+j", "ctrl+h", "ctrl+l",
+    "Tab", "Return", "KP_Enter",
+]

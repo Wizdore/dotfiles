@@ -1,0 +1,12 @@
+id = "wizdore/claude-usage"
+name = "Claude Usage"
+version = "1.0.0"
+plugin_api = 43
+author = "wizdore"
+icon = "sparkles"
+description = "Claude 5-hour and weekly usage, shown while Claude Code is running."
+dependencies = ["jq"]
+
+[[widget]]
+id = "usage"
+entry = "widget.luau"
