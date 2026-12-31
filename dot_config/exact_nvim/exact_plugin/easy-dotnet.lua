@@ -1,5 +1,10 @@
 vim.pack.add({ "https://github.com/GustavEikaas/easy-dotnet.nvim" })
 
+-- setup() launches the dotnet server immediately, so skip it when the SDK is missing
+if vim.fn.executable("dotnet") == 0 then
+	return
+end
+
 local dotnet = require("easy-dotnet")
 vim.keymap.set("n", "<C-p>", function()
 	dotnet.run_project()

@@ -16,7 +16,8 @@ require("conform").setup({
 
 	formatters = {
 		rustfmt = {
-			args = { "--emit=stdout", "--edition=2024" },
+			-- edition comes from Cargo.toml; this is only the fallback for standalone files
+			options = { default_edition = "2024" },
 		},
 	},
 
