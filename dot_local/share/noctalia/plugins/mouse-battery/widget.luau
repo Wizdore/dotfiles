@@ -20,7 +20,6 @@ function update()
     barWidget.render(ui.row({ gap = 6, align = "center" }, {
       ui.glyph({ name = "mouse", size = 14, color = "error" }),
       ui.label({ text = value .. "%", color = "error" }),
-      ui.box({ width = 1, height = 16, fill = "outline_variant" }),
     }))
     barWidget.setTooltip("Mouse battery")
   end, 20000) -- Solaar takes about 7 seconds; the default limit is 5

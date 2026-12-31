@@ -38,7 +38,7 @@ hl.window_rule({
 -- Noctalia: it animates its own surfaces, so Hyprland only adds blur
 local noctaliaLayers = "^noctalia-(bar-.+|notification|dock|panel|attached-panel|osd|window-switcher)$"
 hl.layer_rule({ match = { namespace = noctaliaLayers }, no_anim = true })
-hl.layer_rule({ match = { namespace = noctaliaLayers }, blur = true, blur_popups = true, ignore_alpha = 0.5 })
+hl.layer_rule({ match = { namespace = noctaliaLayers }, blur = true, blur_popups = true, ignore_alpha = 0.2 })
 hl.window_rule({ match = { class = "^(dev\\.noctalia\\.Noctalia.*)$" }, float = true, center = true, size = "(monitor_w*0.7) (monitor_h*0.7)" })
 
 -- Opacity Overrides

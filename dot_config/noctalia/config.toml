@@ -14,22 +14,24 @@ builtin = "Tokyo-Night"
 [bar.default]
 position = "top"
 thickness = 30
+# Glass: see-through and flush with the screen edges; Hyprland blurs what is behind it
 margin_ends = 0
 radius_top_left = 0
 radius_top_right = 0
-background_opacity = 0.93
+background_opacity = 0.35
 radius_bottom_left = 0
 radius_bottom_right = 0
 shadow = false
 capsule = false
-scale = 1.25
-widget_spacing = 12
+scale = 1.2
+widget_spacing = 16
 start = [ "workspace_apps", "media" ]
-center = []
-end = [ "system_alert", "mouse_battery", "claude", "tray", "notifications", "divider", "battery", "divider", "volume", "brightness", "divider", "control-center", "divider", "clock" ]
+center = [ "clock" ]
+end = [ "system_alert", "mouse_battery", "claude", "tray", "volume", "brightness", "battery", "notifications", "control-center" ]
 
 [widget.clock]
 format = "{:%a %b %d  %H:%M}"
+font_weight = 700
 
 # Workspace numbers with the icons of their open windows
 [widget.workspace_apps]
@@ -37,12 +39,9 @@ type = "taskbar"
 group_by_workspace = true
 workspace_label_placement = "inside"
 show_active_indicator = false
-scale = 1.9
+scale = 1.65
 workspace_group_capsule = false
 font_weight = 700
-
-[widget.divider]
-type = "wizdore/divider:line"
 
 [widget.system_alert]
 type = "wizdore/system-alert:alert"
@@ -76,7 +75,8 @@ setup_wizard_enabled = false
     save_to_file = false
 
     [shell.panel]
-    transparency_mode = "soft"
+    transparency_mode = "glass"
+    border_color = "#ffffff1f"
     session_placement = "floating"
     session_position = "center"
 

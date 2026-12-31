@@ -100,11 +100,16 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@eDP-1", 
         show_unlock_hint = true
         show_weather = true
 
+[theme]
+community_palette = "Oxocarbon"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
 [wallpaper.default]
-path = "/home/wizdore/Pictures/Wallpapers/noctalia.png"
+path = "/home/wizdore/Pictures/Wallpapers/wallhaven-lyz3d2.png"
 
 [wallpaper.last]
-path = "/home/wizdore/Pictures/Wallpapers/noctalia.png"
+path = "/home/wizdore/Pictures/Wallpapers/wallhaven-lyz3d2.png"
 
 [wallpaper.monitors.HDMI-A-1]
-path = "/home/wizdore/Pictures/Wallpapers/noctalia.png"
+path = "/home/wizdore/Pictures/Wallpapers/wallhaven-lyz3d2.png"

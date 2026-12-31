@@ -39,7 +39,6 @@ function update()
 
     barWidget.setVisible(#children > 0)
     if #children > 0 then
-      table.insert(children, ui.box({ width = 1, height = 16, fill = "outline_variant" }))
       barWidget.render(ui.row({ gap = 6, align = "center" }, children))
       barWidget.setTooltip("CPU, temperature or memory is very high")
     end

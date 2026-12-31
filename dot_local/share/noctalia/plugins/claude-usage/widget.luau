@@ -34,7 +34,6 @@ function update()
     end
     barWidget.setVisible(#children > 1)
     if #children > 1 then
-      table.insert(children, ui.box({ width = 1, height = 16, fill = "outline_variant" }))
       barWidget.render(ui.row({ gap = 8, align = "center" }, children))
       barWidget.setTooltip(tooltip)
     end
